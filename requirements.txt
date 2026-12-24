@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+ultralytics
+paddleocr
+paddlepaddle
+cvzone
+pandas
+torch
+torchvision
+fpdf2
+python-dotenv
