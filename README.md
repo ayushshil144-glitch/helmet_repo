@@ -28,7 +28,9 @@ helmet_repo/
 │   ├── ocr.py               # PaddleOCR plate reader
 │   ├── tracker.py           # 10-min duplicate cooldown + Indian plate validation
 │   └── vehicle_db.py        # Reads owner data from owners.csv
-├── data/                    # Auto-created on run (owners.csv, logs, challans)
+├── data/ # Auto-created on run (owners.csv, logs, challans)
+    |___owner.csv            #frormat(plate,owner_name,email
+                                     WB24X9876,Rahul Sharma,example@gmail.com)
 ├── clean_csv.py             # Optional utility to clean logged plate text
 ├── main_app.py              # Streamlit entry point
 ├── requirements.txt         # Python dependencies
